@@ -1,0 +1,3 @@
+set(LIBRARY_SOURCES "bar.cc")
+
+target_sources(${LIBRARY_NAME} PRIVATE ${LIBRARY_SOURCES})
